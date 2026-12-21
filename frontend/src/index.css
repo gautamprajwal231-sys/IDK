@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme inline { --color-page: var(--page); --color-card: var(--card); --color-ink: var(--ink); }
+:root { --page: #fbf7ef; --card: #ffffff; --ink: #1e2a4a; color-scheme: light; }
+.dark { --page: #0f1426; --card: #1a2240; --ink: #e8ecf8; color-scheme: dark; }
+body { background: var(--page); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+input, select { color: var(--ink); }
